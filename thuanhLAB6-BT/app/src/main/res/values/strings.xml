@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Đổi đơn vị độ dài</string>
+    <string name="hint_input">Nhập giá trị</string>
+
+    <string-array name="units">
+        <item>Hải lý</item>
+        <item>Dặm</item>
+        <item>Kilometer</item>
+        <item>Lý</item>
+        <item>Met</item>
+        <item>Yard</item>
+        <item>Foot</item>
+        <item>Inches</item>
+    </string-array>
+    <string-array name="length_units">
+        <item>m</item>
+        <item>cm</item>
+        <item>mm</item>
+        <item>km</item>
+    </string-array>
+
+</resources>
